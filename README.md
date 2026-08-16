@@ -1,14 +1,20 @@
-### 👋🏼 Welcome to My GitHub!
+# Hi there, I'm Bhoomika 👋
+
+Master's student in Computer Science at Northeastern University (3.85 GPA). I build full-stack web applications and enjoy working across the stack, from database design to UI.
  
-This is where I build, learn, and share my projects!
- 
-I'm currently a Computer Science graduate student at [Northeastern University](https://www.northeastern.edu/).
+### Tech Stack
  
 **Languages:** Python · Java · JavaScript · TypeScript · SQL · R
  
-**Frameworks, Libraries & Tools:** React.js · Node.js · Express.js · Docker
+**Frameworks & Libraries:** React.js · Node.js · Express.js
  
-**Database Management:** PostgreSQL · MySQL · MongoDB · Snowflake
+**Cloud & Infrastructure:** AWS · Azure · Docker
+ 
+**Databases:** PostgreSQL · MySQL · MongoDB · Snowflake
 
-Always happy to connect, collaborate, or talk through new ideas! [Connect with me on LinkedIn.](https://www.linkedin.com/in/bhoomikagupta11)
+### Open to Work
+ 
+I'm seeking **full-time Software Engineering roles**, starting 2027 — full-stack, backend, or product engineering.
+ 
+📫 [Email](mailto:bhoomikagupta001@gmail.com) · [LinkedIn](https://linkedin.com/in/bhoomikagupta11)
  
